@@ -1,0 +1,82 @@
+{
+    "kind": "customsearch#result",
+    "title": "awslabs/mcp: AWS MCP Servers — specialized MCP ... - GitHub",
+    "htmlTitle": "awslabs/mcp: AWS MCP Servers — specialized MCP ... - GitHub",
+    "link": "https://github.com/awslabs/mcp",
+    "displayLink": "github.com",
+    "snippet": "AWS MCP Servers — specialized MCP servers that bring AWS best practices directly to your development workflow - awslabs/mcp.",
+    "htmlSnippet": "AWS \u003cb\u003eMCP\u003c/b\u003e Servers — specialized \u003cb\u003eMCP\u003c/b\u003e servers that bring AWS \u003cb\u003ebest\u003c/b\u003e practices directly to your development workflow - awslabs/\u003cb\u003emcp\u003c/b\u003e.",
+    "formattedUrl": "https://github.com/awslabs/mcp",
+    "htmlFormattedUrl": "https://github.com/awslabs/\u003cb\u003emcp\u003c/b\u003e",
+    "pagemap": {
+        "cse_thumbnail": [
+        {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9w-3Hc9JzZe2_rl4Ot8Je0SaFDW1llMvfgarg-i2iLO9FsdFQ2818yCop&s",
+            "width": "318",
+            "height": "159"
+        }
+        ],
+        "softwaresourcecode": [
+        {
+            "author": "awslabs",
+            "name": "mcp",
+            "text": "AWS MCP Servers A suite of specialized MCP servers that help you get the most out of AWS, wherever you use MCP. Table of Contents AWS MCP Servers Table of Contents What is the Model Context..."
+        }
+        ],
+        "metatags": [
+        {
+            "octolytics-url": "https://collector.github.com/github/collect",
+            "apple-itunes-app": "app-id=1477376905, app-argument=https://github.com/awslabs/mcp",
+            "og:image": "https://repository-images.githubusercontent.com/952238700/4fcd85d9-3950-4896-81cd-a03df4be9892",
+            "twitter:card": "summary_large_image",
+            "theme-color": "#1e2327",
+            "og:site_name": "GitHub",
+            "hovercard-subject-tag": "repository:952238700",
+            "turbo-body-classes": "logged-out env-production page-responsive",
+            "release": "bfb06ce4dc1917996424f1768cd19051f9c30002",
+            "html-safe-nonce": "1f9297f64b59a6222d305e0265c919011a7179bfc0b2db551ee6f6e8466a555d",
+            "expected-hostname": "github.com",
+            "og:description": "AWS MCP Servers — specialized MCP servers that bring AWS best practices directly to your development workflow - awslabs/mcp",
+            "twitter:image": "https://repository-images.githubusercontent.com/952238700/4fcd85d9-3950-4896-81cd-a03df4be9892",
+            "browser-errors-url": "https://api.github.com/_private/browser/errors",
+            "octolytics-dimension-user_login": "awslabs",
+            "hostname": "github.com",
+            "twitter:site": "@github",
+            "browser-stats-url": "https://api.github.com/_private/browser/stats",
+            "route-pattern": "/:user_id/:repository",
+            "visitor-payload": "eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJBNTY5OjIyODQ0MzoxNjA3NUVGOjFFOENDODU6NjgzRjc5NDIiLCJ2aXNpdG9yX2lkIjoiMzUzNzg1NTMzMTg2NDA2NzIyIiwicmVnaW9uX2VkZ2UiOiJpYWQiLCJyZWdpb25fcmVuZGVyIjoiaWFkIn0=",
+            "github-keyboard-shortcuts": "repository,copilot",
+            "octolytics-dimension-repository_id": "952238700",
+            "octolytics-dimension-repository_network_root_nwo": "awslabs/mcp",
+            "fetch-nonce": "v2:a8249768-3dbf-c8b1-15cf-65125598b951",
+            "twitter:title": "GitHub - awslabs/mcp: AWS MCP Servers — specialized MCP servers that bring AWS best practices directly to your development workflow",
+            "og:image:alt": "AWS MCP Servers — specialized MCP servers that bring AWS best practices directly to your development workflow - awslabs/mcp",
+            "og:type": "object",
+            "og:title": "GitHub - awslabs/mcp: AWS MCP Servers — specialized MCP servers that bring AWS best practices directly to your development workflow",
+            "visitor-hmac": "b8eeaa01482ae41a0398690ff236bd6708875eb4b43fa6e5e6a30fbf42078084",
+            "turbo-cache-control": "no-preview",
+            "route-action": "disambiguate",
+            "request-id": "A569:228443:16075EF:1E8CC85:683F7942",
+            "analytics-location": "/\u003cuser-name\u003e/\u003crepo-name\u003e",
+            "color-scheme": "light dark",
+            "octolytics-dimension-repository_is_fork": "false",
+            "go-import": "github.com/awslabs/mcp git https://github.com/awslabs/mcp.git",
+            "octolytics-dimension-user_id": "3299148",
+            "octolytics-dimension-repository_public": "true",
+            "fb:app_id": "1401488693436528",
+            "octolytics-dimension-repository_network_root_id": "952238700",
+            "octolytics-dimension-repository_nwo": "awslabs/mcp",
+            "viewport": "width=device-width",
+            "twitter:description": "AWS MCP Servers — specialized MCP servers that bring AWS best practices directly to your development workflow - awslabs/mcp",
+            "route-controller": "files",
+            "current-catalog-service-hash": "f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb",
+            "og:url": "https://github.com/awslabs/mcp"
+        }
+        ],
+        "cse_image": [
+        {
+            "src": "https://repository-images.githubusercontent.com/952238700/4fcd85d9-3950-4896-81cd-a03df4be9892"
+        }
+        ]
+    }
+}

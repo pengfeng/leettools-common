@@ -1,0 +1,36 @@
+{
+  "kind": "customsearch#result",
+  "title": "Can someone explain MCP to me? How are you using it? And what ...",
+  "htmlTitle": "Can someone explain \u003cb\u003eMCP\u003c/b\u003e to me? How are you using it? And what ...",
+  "link": "https://www.reddit.com/r/ClaudeAI/comments/1h55zxd/can_someone_explain_mcp_to_me_how_are_you_using/",
+  "displayLink": "www.reddit.com",
+  "snippet": "Dec 2, 2024 ... Just dumped the entire docs and sample apps from the github repo into Claude, gave it my OpenAPI spec, and had it spit out a fully working MCP ...",
+  "htmlSnippet": "Dec 2, 2024 \u003cb\u003e...\u003c/b\u003e Just dumped the entire docs and sample apps from the github \u003cb\u003erepo\u003c/b\u003e into Claude, gave it my OpenAPI spec, and had it spit out a fully working \u003cb\u003eMCP\u003c/b\u003e&nbsp;...",
+  "formattedUrl": "https://www.reddit.com/.../can_someone_explain_mcp_to_me_how_are_yo...",
+  "htmlFormattedUrl": "https://www.reddit.com/.../can_someone_explain_\u003cb\u003emcp\u003c/b\u003e_to_me_how_are_yo...",
+  "pagemap": {
+    "metatags": [
+      {
+        "og:image": "https://share.redd.it/preview/post/1h55zxd",
+        "theme-color": "#000000",
+        "og:image:width": "1200",
+        "og:type": "website",
+        "og:image:alt": "An image containing a preview of the post",
+        "twitter:card": "summary_large_image",
+        "twitter:title": "r/ClaudeAI on Reddit: Can someone explain MCP to me? How are you using it? And what has it allowed you to do that you couldn’t do before?",
+        "og:site_name": "Reddit",
+        "og:title": "r/ClaudeAI on Reddit: Can someone explain MCP to me? How are you using it? And what has it allowed you to do that you couldn’t do before?",
+        "og:image:height": "630",
+        "msapplication-navbutton-color": "#000000",
+        "og:description": "Posted by u/JoshSummers - 231 votes and 184 comments",
+        "twitter:image": "https://share.redd.it/preview/post/1h55zxd",
+        "apple-mobile-web-app-status-bar-style": "black",
+        "twitter:site": "@reddit",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "apple-mobile-web-app-capable": "yes",
+        "og:ttl": "600",
+        "og:url": "https://www.reddit.com/r/ClaudeAI/comments/1h55zxd/can_someone_explain_mcp_to_me_how_are_you_using/"
+      }
+    ]
+  }
+}

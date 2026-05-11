@@ -1,0 +1,3512 @@
+{
+    "kind": "customsearch#search",
+    "url": {
+      "type": "application/json",
+      "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+    },
+    "queries": {
+      "request": [
+        {
+          "title": "Google Custom Search - site:x.com/tesla",
+          "totalResults": "553",
+          "searchTerms": "site:x.com/tesla",
+          "count": 10,
+          "startIndex": 1,
+          "inputEncoding": "utf8",
+          "outputEncoding": "utf8",
+          "safe": "active",
+          "cx": "a4c8ae86e620e48b2",
+          "dateRestrict": "d365"
+        }
+      ],
+      "nextPage": [
+        {
+          "title": "Google Custom Search - site:x.com/tesla",
+          "totalResults": "553",
+          "searchTerms": "site:x.com/tesla",
+          "count": 10,
+          "startIndex": 11,
+          "inputEncoding": "utf8",
+          "outputEncoding": "utf8",
+          "safe": "active",
+          "cx": "a4c8ae86e620e48b2",
+          "dateRestrict": "d365"
+        }
+      ]
+    },
+    "context": {
+      "title": "google"
+    },
+    "searchInformation": {
+      "searchTime": 0.131615,
+      "formattedSearchTime": "0.13",
+      "totalResults": "553",
+      "formattedTotalResults": "553"
+    },
+    "items": [
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla (@Tesla) / X",
+        "htmlTitle": "Tesla (@Tesla) / X",
+        "link": "https://x.com/tesla",
+        "displayLink": "x.com",
+        "snippet": "1 day ago ... Join Tesla VP @larsmoravy for an exclusive keynote on cutting-edge vehicle engineering! Insider views on Cybertruck, Robotaxi, & sustainable energy innovations.",
+        "htmlSnippet": "1 day ago \u003cb\u003e...\u003c/b\u003e Join Tesla VP @larsmoravy for an exclusive keynote on cutting-edge vehicle engineering! Insider views on Cybertruck, Robotaxi, &amp; sustainable energy innovations.",
+        "formattedUrl": "https://x.com/tesla",
+        "htmlFormattedUrl": "https://x.com/tesla",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxiMN3oWW1i7QwtSYw2mWiNjJn1FoFFJsYX3hNkMw3KboQy50o3pSzMXQJ&s",
+              "width": "200",
+              "height": "200"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gwn8-0HWEAAWn-S.jpg",
+              "width": "1600",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gwn8-0HWEAAWn-S?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GxRmbOvXoAsXVjX.png",
+              "width": "2160",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GxRmbOvXoAsXVjX?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GxLUKpVXwAAznQh.jpg",
+              "width": "1066",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GxLUKpVXwAAznQh?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwudckFXIAA_6tR.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwudckFXIAA_6tR?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwudckKXQAAh_6M.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwudckKXQAAh_6M?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwudckFW0AA0Qn6.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwudckFW0AA0Qn6?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwudckGX0AAWQia.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwudckGX0AAWQia?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "1686044379910131718",
+              "givenname": "Cybertruck",
+              "disambiguatingdescription": "Tesla",
+              "additionalname": "cybertruck"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "1659653864138612761",
+              "givenname": "Tesla AI",
+              "disambiguatingdescription": "Tesla",
+              "additionalname": "Tesla_AI"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "1118594454515003393",
+              "givenname": "Dirty Tesla",
+              "disambiguatingdescription": "Rebellionaire",
+              "additionalname": "DirtyTesLa"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "44196397",
+              "givenname": "Elon Musk",
+              "disambiguatingdescription": "X",
+              "additionalname": "elonmusk"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "1686044379910131718",
+              "givenname": "Cybertruck",
+              "disambiguatingdescription": "Tesla",
+              "additionalname": "cybertruck"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "15095",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1948366477964226903/likes"
+            },
+            {
+              "userinteractioncount": "3300",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1948366477964226903/retweets"
+            },
+            {
+              "userinteractioncount": "254",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1948366477964226903/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1560",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1948366477964226903"
+            },
+            {
+              "userinteractioncount": "3767980",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "13228",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1951343000514105754/likes"
+            },
+            {
+              "userinteractioncount": "2308",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1951343000514105754/retweets"
+            },
+            {
+              "userinteractioncount": "170",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1951343000514105754/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1382",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1951343000514105754"
+            },
+            {
+              "userinteractioncount": "1534128",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "1072",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1951343002200276996/likes"
+            },
+            {
+              "userinteractioncount": "92",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1951343002200276996/retweets"
+            },
+            {
+              "userinteractioncount": "3",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1951343002200276996/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "52",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1951343002200276996"
+            },
+            {
+              "userinteractioncount": "120975",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "3827",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1951308393303404937/likes"
+            },
+            {
+              "userinteractioncount": "440",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1951308393303404937/retweets"
+            },
+            {
+              "userinteractioncount": "16",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1951308393303404937/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "204",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1951308393303404937"
+            },
+            {
+              "userinteractioncount": "313215",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "4454",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/cybertruck/status/1951198323760660784/likes"
+            },
+            {
+              "userinteractioncount": "517",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/cybertruck/status/1951198323760660784/retweets"
+            },
+            {
+              "userinteractioncount": "35",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/cybertruck/status/1951198323760660784/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "205",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/cybertruck/status/1951198323760660784"
+            },
+            {
+              "userinteractioncount": "221685",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "3362",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950989287819714854/likes"
+            },
+            {
+              "userinteractioncount": "527",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950989287819714854/retweets"
+            },
+            {
+              "userinteractioncount": "19",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950989287819714854/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "232",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950989287819714854"
+            },
+            {
+              "userinteractioncount": "386927",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "10707",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950857844468904167/likes"
+            },
+            {
+              "userinteractioncount": "903",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950857844468904167/retweets"
+            },
+            {
+              "userinteractioncount": "93",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950857844468904167/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "516",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950857844468904167"
+            },
+            {
+              "userinteractioncount": "533895",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "40247",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950490638895464738/likes"
+            },
+            {
+              "userinteractioncount": "3140",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950490638895464738/retweets"
+            },
+            {
+              "userinteractioncount": "581",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950490638895464738/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1672",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950490638895464738"
+            },
+            {
+              "userinteractioncount": "49505675",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "5375",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950501155097723317/likes"
+            },
+            {
+              "userinteractioncount": "236",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950501155097723317/retweets"
+            },
+            {
+              "userinteractioncount": "24",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950501155097723317/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "124",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950501155097723317"
+            },
+            {
+              "userinteractioncount": "223047",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "940",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950309790623977904/likes"
+            },
+            {
+              "userinteractioncount": "158",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950309790623977904/retweets"
+            },
+            {
+              "userinteractioncount": "4",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950309790623977904/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "53",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950309790623977904"
+            },
+            {
+              "userinteractioncount": "192679",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "11453",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950309789067857961/likes"
+            },
+            {
+              "userinteractioncount": "2030",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950309789067857961/retweets"
+            },
+            {
+              "userinteractioncount": "152",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950309789067857961/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "762",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950309789067857961"
+            },
+            {
+              "userinteractioncount": "1450871",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "13774",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950222283915628743/likes"
+            },
+            {
+              "userinteractioncount": "1727",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950222283915628743/retweets"
+            },
+            {
+              "userinteractioncount": "183",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950222283915628743/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1084",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950222283915628743"
+            },
+            {
+              "userinteractioncount": "881920",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "4309",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1950128949784166592/likes"
+            },
+            {
+              "userinteractioncount": "743",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1950128949784166592/retweets"
+            },
+            {
+              "userinteractioncount": "38",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1950128949784166592/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "295",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1950128949784166592"
+            },
+            {
+              "userinteractioncount": "559311",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "7896",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1949789522381983940/likes"
+            },
+            {
+              "userinteractioncount": "1005",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1949789522381983940/retweets"
+            },
+            {
+              "userinteractioncount": "90",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1949789522381983940/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "697",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1949789522381983940"
+            },
+            {
+              "userinteractioncount": "454572",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "7777",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla_AI/status/1949725198238036392/likes"
+            },
+            {
+              "userinteractioncount": "1136",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla_AI/status/1949725198238036392/retweets"
+            },
+            {
+              "userinteractioncount": "94",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla_AI/status/1949725198238036392/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "346",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla_AI/status/1949725198238036392"
+            },
+            {
+              "userinteractioncount": "654639",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "10558",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/DirtyTesLa/status/1949594937491595315/likes"
+            },
+            {
+              "userinteractioncount": "2543",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/DirtyTesLa/status/1949594937491595315/retweets"
+            },
+            {
+              "userinteractioncount": "208",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/DirtyTesLa/status/1949594937491595315/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "856",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/DirtyTesLa/status/1949594937491595315"
+            },
+            {
+              "userinteractioncount": "4083468",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "15168",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1949504038372024523/likes"
+            },
+            {
+              "userinteractioncount": "2025",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1949504038372024523/retweets"
+            },
+            {
+              "userinteractioncount": "111",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1949504038372024523/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1004",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1949504038372024523"
+            },
+            {
+              "userinteractioncount": "1575349",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "53649",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/elonmusk/status/1949285990566420841/likes"
+            },
+            {
+              "userinteractioncount": "10881",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/elonmusk/status/1949285990566420841/retweets"
+            },
+            {
+              "userinteractioncount": "206",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/elonmusk/status/1949285990566420841/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "5253",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/elonmusk/status/1949285990566420841"
+            },
+            {
+              "userinteractioncount": "12732514",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "2876",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1949489113792397701/likes"
+            },
+            {
+              "userinteractioncount": "518",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1949489113792397701/retweets"
+            },
+            {
+              "userinteractioncount": "13",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1949489113792397701/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "131",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1949489113792397701"
+            },
+            {
+              "userinteractioncount": "389369",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "3962",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/cybertruck/status/1948824388922753092/likes"
+            },
+            {
+              "userinteractioncount": "545",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/cybertruck/status/1948824388922753092/retweets"
+            },
+            {
+              "userinteractioncount": "38",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/cybertruck/status/1948824388922753092/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "247",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/cybertruck/status/1948824388922753092"
+            },
+            {
+              "userinteractioncount": "266619",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "9481",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1949429262232048034/likes"
+            },
+            {
+              "userinteractioncount": "2160",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1949429262232048034/retweets"
+            },
+            {
+              "userinteractioncount": "74",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1949429262232048034/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "563",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1949429262232048034"
+            },
+            {
+              "userinteractioncount": "2538841",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
+              "theme-color": "#FFFFFF",
+              "og:type": "profile",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://user?screen_name=Tesla",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Electric vehicles, giant batteries & solar, AI & robotics",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://user?screen_name=Tesla",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla",
+              "al:android:app_name": "X"
+            }
+          ],
+          "videoobject": [
+            {
+              "duration": "PT0H0M28S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1951343000514105754",
+              "contenturl": "https://video.twimg.com/amplify_video/1951342782485860352/vid/avc1/2160x3840/I3HlawRWTY_mKcJf.mp4?tag=21",
+              "uploaddate": "2025-08-01T18:03:20.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1951342782485860352/img/-oTmEzhBfWLma0WA.jpg"
+            },
+            {
+              "duration": "PT0H4M14S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1950968837945643088",
+              "contenturl": "https://video.twimg.com/amplify_video/1950968295735308288/vid/avc1/3840x2160/CzeuTia3FzlxLoqn.mp4?tag=21",
+              "uploaddate": "2025-07-31T17:16:32.000Z",
+              "name": "@DevinOlsenn's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1950968295735308288/img/XlaP9CtjKCIVEiZd.jpg"
+            },
+            {
+              "duration": "PT0H0M18S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1950490638895464738",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1090270082549264384/pu/vid/720x900/ZJehc-plzxRoVdZD.mp4?tag=6",
+              "uploaddate": "2025-07-30T09:36:21.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1090270082549264384/pu/img/dhSn2bBWhg2TS-n4.jpg"
+            },
+            {
+              "duration": "PT0H0M23S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1950309789067857961",
+              "contenturl": "https://video.twimg.com/amplify_video/1950307715085193216/vid/avc1/3840x2160/o3osBUQh_Ppyq_U6.mp4?tag=21",
+              "uploaddate": "2025-07-29T21:37:43.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1950307715085193216/img/5AkGOz3c8feRzsT4.jpg"
+            },
+            {
+              "duration": "PT0H0M11S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1949995134747381996",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1949995051981164547/pu/vid/avc1/720x1280/df46bAdmodo1VlB7.mp4?tag=12",
+              "uploaddate": "2025-07-29T00:47:23.000Z",
+              "name": "@spotted_model's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1949995051981164547/pu/img/g1_98aJ1M72SokjJ.jpg"
+            },
+            {
+              "duration": "PT0H1M23S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1949594937491595315",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1949594697334190082/pu/vid/avc1/1280x720/XOKaJg-8oieeL3Wu.mp4?tag=12",
+              "uploaddate": "2025-07-27T22:17:09.000Z",
+              "name": "@DirtyTesLa's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1949594697334190082/pu/img/IUkud3woll3XvBxl.jpg"
+            },
+            {
+              "duration": "PT0H1M23S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1949594937491595315",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1949594697334190082/pu/vid/avc1/1280x720/XOKaJg-8oieeL3Wu.mp4?tag=12",
+              "uploaddate": "2025-07-27T22:17:09.000Z",
+              "name": "@DirtyTesLa's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1949594697334190082/pu/img/IUkud3woll3XvBxl.jpg"
+            },
+            {
+              "duration": "PT0H3M6S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1949022509376176437",
+              "contenturl": "https://video.twimg.com/amplify_video/1949021132629442561/vid/avc1/3840x2160/WaKv3CvVQxM0nXmX.mp4?tag=21",
+              "uploaddate": "2025-07-26T08:22:31.000Z",
+              "name": "@WholeMarsBlog's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1949021132629442561/img/WTtsviezKoJb4W1y.jpg"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Profile posts"
+            }
+          ],
+          "creativework": [
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/uhEpDkVuNE"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/rxLxZQhUzU"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/0ijw6y4rsP"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/BCVJEtxbnD"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/IIsQxZ9jDP"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/9hWAbLNrVa"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/jnehvPg2Me"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1948366477964226903",
+              "commentcount": "1560",
+              "articlebody": "A Tesla using Autopilot technology today is already 10x safer than the average US driver",
+              "position": "1",
+              "datecreated": "2025-07-24T12:55:41.000Z",
+              "datepublished": "2025-07-24T12:55:41.000Z",
+              "url": "https://twitter.com/Tesla/status/1948366477964226903"
+            },
+            {
+              "identifier": "1951343000514105754",
+              "commentcount": "1382",
+              "articlebody": "A vehicle display you actually want to use No lag, no buffering",
+              "position": "2",
+              "datecreated": "2025-08-01T18:03:20.000Z",
+              "datepublished": "2025-08-01T18:03:20.000Z",
+              "url": "https://twitter.com/Tesla/status/1951343000514105754"
+            },
+            {
+              "identifier": "1951343002200276996",
+              "commentcount": "52",
+              "articlebody": "Real time playback, not sped up 100% tap accuracy 😎",
+              "ispartof": "https://twitter.com/Tesla/status/1951343000514105754",
+              "position": "3",
+              "datecreated": "2025-08-01T18:03:20.000Z",
+              "datepublished": "2025-08-01T18:03:20.000Z",
+              "url": "https://twitter.com/Tesla/status/1951343002200276996"
+            },
+            {
+              "identifier": "1951308393303404937",
+              "commentcount": "204",
+              "articlebody": "Big battery go brrrrrr",
+              "position": "4",
+              "datecreated": "2025-08-01T15:45:49.000Z",
+              "isbasedon": "https://twitter.com/Tesla_Megapack/status/1951298550899294455",
+              "datepublished": "2025-08-01T15:45:49.000Z",
+              "url": "https://twitter.com/Tesla/status/1951308393303404937"
+            },
+            {
+              "identifier": "1951198718356607070",
+              "position": "5",
+              "datecreated": "2025-08-01T08:30:00.000Z",
+              "datepublished": "2025-08-01T08:30:00.000Z"
+            },
+            {
+              "identifier": "1951198323760660784",
+              "commentcount": "205",
+              "articlebody": "Just letting you know that Cybertruck has the lowest probability of injury & lowest rollover risk of any pickup tested by NHTSA And I drive myself to help avoid accidents in the first place...",
+              "datecreated": "2025-08-01T08:28:26.000Z",
+              "datepublished": "2025-08-01T08:28:26.000Z",
+              "url": "https://twitter.com/cybertruck/status/1951198323760660784"
+            },
+            {
+              "identifier": "1950989287819714854",
+              "commentcount": "232",
+              "articlebody": "Take in the views with FSD Supervised",
+              "position": "6",
+              "datecreated": "2025-07-31T18:37:48.000Z",
+              "isbasedon": "https://twitter.com/DevinOlsenn/status/1950968837945643088",
+              "datepublished": "2025-07-31T18:37:48.000Z",
+              "url": "https://twitter.com/Tesla/status/1950989287819714854"
+            },
+            {
+              "identifier": "1950857844468904167",
+              "commentcount": "516",
+              "articlebody": "Nice to meet you",
+              "position": "7",
+              "datecreated": "2025-07-31T09:55:29.000Z",
+              "datepublished": "2025-07-31T09:55:29.000Z",
+              "url": "https://twitter.com/Tesla/status/1950857844468904167"
+            },
+            {
+              "identifier": "1950490638895464738",
+              "commentcount": "1672",
+              "articlebody": "Our seats robot also has great jeans",
+              "position": "8",
+              "datecreated": "2025-07-30T09:36:21.000Z",
+              "datepublished": "2025-07-30T09:36:21.000Z",
+              "url": "https://twitter.com/Tesla/status/1950490638895464738"
+            },
+            {
+              "identifier": "1950501155097723317",
+              "commentcount": "124",
+              "articlebody": "Seatney",
+              "ispartof": "https://twitter.com/Tesla/status/1950490638895464738",
+              "position": "9",
+              "datecreated": "2025-07-30T10:18:08.000Z",
+              "datepublished": "2025-07-30T10:18:08.000Z",
+              "url": "https://twitter.com/Tesla/status/1950501155097723317"
+            },
+            {
+              "identifier": "1950309790623977904",
+              "commentcount": "53",
+              "articlebody": "To enable → Toybox \u003e Light Sync \u003e Sync Accent Lights w/ Music",
+              "ispartof": "https://twitter.com/Tesla/status/1950309789067857961",
+              "position": "10",
+              "datecreated": "2025-07-29T21:37:43.000Z",
+              "datepublished": "2025-07-29T21:37:43.000Z",
+              "url": "https://twitter.com/Tesla/status/1950309790623977904"
+            },
+            {
+              "identifier": "1950309789067857961",
+              "commentcount": "762",
+              "articlebody": "Turn your Tesla into a rave cave with the new Light Sync feature 🎶 Rolling out now in software update 2025.26+",
+              "position": "11",
+              "datecreated": "2025-07-29T21:37:43.000Z",
+              "datepublished": "2025-07-29T21:37:43.000Z",
+              "url": "https://twitter.com/Tesla/status/1950309789067857961"
+            },
+            {
+              "identifier": "1950222283915628743",
+              "commentcount": "1084",
+              "articlebody": "FSD Supervised – Does not drive under the influence – Is never tired – Doesn't drive recklessly – Doesn't experience road rage But it is trained on billions of miles of real-world video...",
+              "position": "12",
+              "datecreated": "2025-07-29T15:50:00.000Z",
+              "datepublished": "2025-07-29T15:50:00.000Z",
+              "url": "https://twitter.com/Tesla/status/1950222283915628743"
+            },
+            {
+              "identifier": "1950128949784166592",
+              "commentcount": "295",
+              "articlebody": "Turn on Parental Controls for peace of mind when your teen’s out driving This allows you to restrict speed + acceleration & require safety features like Speed Limit Warning or Automatic Emergency...",
+              "position": "13",
+              "datecreated": "2025-07-29T09:39:07.000Z",
+              "isbasedon": "https://twitter.com/spotted_model/status/1949995134747381996",
+              "datepublished": "2025-07-29T09:39:07.000Z",
+              "url": "https://twitter.com/Tesla/status/1950128949784166592"
+            },
+            {
+              "identifier": "1949789522381983940",
+              "commentcount": "697",
+              "articlebody": "You don’t have to plan or think ahead when traveling in a Tesla No prep needed. Literally none at all. You send your destination to the car directly from your phone. It comes up with the...",
+              "position": "14",
+              "datecreated": "2025-07-28T11:10:22.000Z",
+              "datepublished": "2025-07-28T11:10:22.000Z",
+              "url": "https://twitter.com/Tesla/status/1949789522381983940"
+            },
+            {
+              "identifier": "1949750617150263353",
+              "position": "15",
+              "datecreated": "2025-07-28T08:35:46.000Z",
+              "datepublished": "2025-07-28T08:35:46.000Z"
+            },
+            {
+              "identifier": "1949725198238036392",
+              "commentcount": "346",
+              "articlebody": "FSD Supervised understands when to exit a toll booth Using its pillar & side repeater cameras, the car can see the transaction happening – and automatically proceeds once the transaction...",
+              "datecreated": "2025-07-28T06:54:46.000Z",
+              "isbasedon": "https://twitter.com/DirtyTesLa/status/1949594937491595315",
+              "datepublished": "2025-07-28T06:54:46.000Z",
+              "url": "https://twitter.com/Tesla_AI/status/1949725198238036392"
+            },
+            {
+              "identifier": "1949610083324674192",
+              "position": "16",
+              "datecreated": "2025-07-27T23:17:20.000Z",
+              "datepublished": "2025-07-27T23:17:20.000Z"
+            },
+            {
+              "identifier": "1949594937491595315",
+              "commentcount": "856",
+              "articlebody": "FSD 13.2.9 pulls up to a toll booth, waits for me to complete my transaction, then pulls away without a gate. 😳 Incredible.",
+              "datecreated": "2025-07-27T22:17:09.000Z",
+              "isbasedon": "https://twitter.com/WifeDirtyTesla/status/1949533216852906034",
+              "datepublished": "2025-07-27T22:17:09.000Z",
+              "url": "https://twitter.com/DirtyTesLa/status/1949594937491595315"
+            },
+            {
+              "identifier": "1949504038372024523",
+              "commentcount": "1004",
+              "articlebody": "The Tesla community truly rocks We wouldn’t be here without your passion, support & dedication Love, always ❤️",
+              "position": "17",
+              "datecreated": "2025-07-27T16:15:57.000Z",
+              "datepublished": "2025-07-27T16:15:57.000Z",
+              "url": "https://twitter.com/Tesla/status/1949504038372024523"
+            },
+            {
+              "identifier": "1949489205391810986",
+              "position": "18",
+              "datecreated": "2025-07-27T15:17:00.000Z",
+              "datepublished": "2025-07-27T15:17:00.000Z"
+            },
+            {
+              "identifier": "1949285990566420841",
+              "commentcount": "5253",
+              "articlebody": "Interview with Tesla Owners SV",
+              "datecreated": "2025-07-27T01:49:30.000Z",
+              "isbasedon": "https://twitter.com/teslaownersSV/status/1949267961870770221",
+              "datepublished": "2025-07-27T01:49:30.000Z",
+              "url": "https://twitter.com/elonmusk/status/1949285990566420841"
+            },
+            {
+              "identifier": "1949489113792397701",
+              "commentcount": "131",
+              "articlebody": "Interview with our VP of Vehicle Engineering, @larsmoravy",
+              "position": "19",
+              "datecreated": "2025-07-27T15:16:39.000Z",
+              "isbasedon": "https://twitter.com/teslaownersSV/status/1949228233293193301",
+              "datepublished": "2025-07-27T15:16:39.000Z",
+              "url": "https://twitter.com/Tesla/status/1949489113792397701"
+            },
+            {
+              "identifier": "1949464666029130018",
+              "position": "20",
+              "datecreated": "2025-07-27T13:39:30.000Z",
+              "datepublished": "2025-07-27T13:39:30.000Z"
+            },
+            {
+              "identifier": "1948824388922753092",
+              "commentcount": "247",
+              "articlebody": "Imagine you could road trip for free Well … inventory Cybertrucks come with 1 year of free Supercharging Go get back out in the world. Get back out on the road. Do the bucket list trips....",
+              "datecreated": "2025-07-25T19:15:16.000Z",
+              "datepublished": "2025-07-25T19:15:16.000Z",
+              "url": "https://twitter.com/cybertruck/status/1948824388922753092"
+            },
+            {
+              "identifier": "1949429262232048034",
+              "commentcount": "563",
+              "articlebody": "Tesla drives itself down Lombard Street in San Francisco under supervision",
+              "position": "21",
+              "datecreated": "2025-07-27T11:18:49.000Z",
+              "isbasedon": "https://twitter.com/WholeMarsBlog/status/1949022509376176437",
+              "datepublished": "2025-07-27T11:18:49.000Z",
+              "url": "https://twitter.com/Tesla/status/1949429262232048034"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Highlights by Tesla (@Tesla) / X",
+        "htmlTitle": "Highlights by Tesla (@Tesla) / X",
+        "link": "https://x.com/Tesla/highlights",
+        "displayLink": "x.com",
+        "snippet": "Oct 24, 2024 ... Model S & X are now even better – launching today in the US Highlights: – Frost Blue paint color – Up to 410 miles of range (Model S Long Range – our ...",
+        "htmlSnippet": "Oct 24, 2024 \u003cb\u003e...\u003c/b\u003e Model S &amp; X are now even better – launching today in the US Highlights: – Frost Blue paint color – Up to 410 miles of range (Model S Long Range – our&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/highlights",
+        "htmlFormattedUrl": "https://x.com/Tesla/highlights",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxiMN3oWW1i7QwtSYw2mWiNjJn1FoFFJsYX3hNkMw3KboQy50o3pSzMXQJ&s",
+              "width": "200",
+              "height": "200"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/GiBPw1lW0AA7vLa.jpg",
+              "width": "4000",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GiBPw1lW0AA7vLa?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GiBP3S9XkAAwdN5.jpg",
+              "width": "4000",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GiBP3S9XkAAwdN5?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GiBQAgRW4AAHHh-.jpg",
+              "width": "4000",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GiBQAgRW4AAHHh-?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GiBQjxOXcAAaFDL.jpg",
+              "width": "4000",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GiBQjxOXcAAaFDL?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GaljoESWUAAWvuf.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GaljoESWUAAWvuf?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GUYt5NQWEAAxduc.jpg",
+              "width": "1064",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GUYt5NQWEAAxduc?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GFS34Y4XsAAGUEq.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GFS34Y4XsAAGUEq?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/FyrxuqjWwBIZ_iK.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/FyrxuqjWwBIZ_iK?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            },
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "20081",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1936877624036307315/likes"
+            },
+            {
+              "userinteractioncount": "4009",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1936877624036307315/retweets"
+            },
+            {
+              "userinteractioncount": "325",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1936877624036307315/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1278",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1936877624036307315"
+            },
+            {
+              "userinteractioncount": "7301575",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "22260",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1933332656466636911/likes"
+            },
+            {
+              "userinteractioncount": "3702",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1933332656466636911/retweets"
+            },
+            {
+              "userinteractioncount": "606",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1933332656466636911/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "2727",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1933332656466636911"
+            },
+            {
+              "userinteractioncount": "27086809",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "17316",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1913287517329109170/likes"
+            },
+            {
+              "userinteractioncount": "3818",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1913287517329109170/retweets"
+            },
+            {
+              "userinteractioncount": "285",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1913287517329109170/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "2401",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1913287517329109170"
+            },
+            {
+              "userinteractioncount": "4023021",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "21610",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1898396889361391706/likes"
+            },
+            {
+              "userinteractioncount": "4773",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1898396889361391706/retweets"
+            },
+            {
+              "userinteractioncount": "550",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1898396889361391706/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "3849",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1898396889361391706"
+            },
+            {
+              "userinteractioncount": "3482871",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "21834",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1888344721250189646/likes"
+            },
+            {
+              "userinteractioncount": "4865",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1888344721250189646/retweets"
+            },
+            {
+              "userinteractioncount": "466",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1888344721250189646/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "2026",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1888344721250189646"
+            },
+            {
+              "userinteractioncount": "4796829",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "7264",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1884605742826557729/likes"
+            },
+            {
+              "userinteractioncount": "1400",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1884605742826557729/retweets"
+            },
+            {
+              "userinteractioncount": "189",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1884605742826557729/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "575",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1884605742826557729"
+            },
+            {
+              "userinteractioncount": "1689241",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "19196",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1882595585993376179/likes"
+            },
+            {
+              "userinteractioncount": "3394",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1882595585993376179/retweets"
+            },
+            {
+              "userinteractioncount": "578",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1882595585993376179/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "2493",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1882595585993376179"
+            },
+            {
+              "userinteractioncount": "4513503",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "31252",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1757817032559452498/likes"
+            },
+            {
+              "userinteractioncount": "6917",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1757817032559452498/retweets"
+            },
+            {
+              "userinteractioncount": "707",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1757817032559452498/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "5249",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1757817032559452498"
+            },
+            {
+              "userinteractioncount": "6375103",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "6448",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1849421034220339289/likes"
+            },
+            {
+              "userinteractioncount": "1304",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1849421034220339289/retweets"
+            },
+            {
+              "userinteractioncount": "67",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1849421034220339289/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "814",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1849421034220339289"
+            },
+            {
+              "userinteractioncount": "2632410",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "4756",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1849175810919325962/likes"
+            },
+            {
+              "userinteractioncount": "930",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1849175810919325962/retweets"
+            },
+            {
+              "userinteractioncount": "137",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1849175810919325962/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "353",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1849175810919325962"
+            },
+            {
+              "userinteractioncount": "1620107",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "9417",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1844572058769924143/likes"
+            },
+            {
+              "userinteractioncount": "1462",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1844572058769924143/retweets"
+            },
+            {
+              "userinteractioncount": "169",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1844572058769924143/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "678",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1844572058769924143"
+            },
+            {
+              "userinteractioncount": "3445867",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "56462",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1843922599765590148/likes"
+            },
+            {
+              "userinteractioncount": "14527",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1843922599765590148/retweets"
+            },
+            {
+              "userinteractioncount": "3668",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1843922599765590148/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "7016",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1843922599765590148"
+            },
+            {
+              "userinteractioncount": "152395598",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "12119",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1821193568545067131/likes"
+            },
+            {
+              "userinteractioncount": "2998",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1821193568545067131/retweets"
+            },
+            {
+              "userinteractioncount": "388",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1821193568545067131/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "2117",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1821193568545067131"
+            },
+            {
+              "userinteractioncount": "4385023",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "6947",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1817997751541551194/likes"
+            },
+            {
+              "userinteractioncount": "1258",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1817997751541551194/retweets"
+            },
+            {
+              "userinteractioncount": "117",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1817997751541551194/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "545",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1817997751541551194"
+            },
+            {
+              "userinteractioncount": "14769029",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "16581",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1809928986807443861/likes"
+            },
+            {
+              "userinteractioncount": "2736",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1809928986807443861/retweets"
+            },
+            {
+              "userinteractioncount": "252",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1809928986807443861/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1892",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1809928986807443861"
+            },
+            {
+              "userinteractioncount": "6738279",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "5075",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1795194936964366377/likes"
+            },
+            {
+              "userinteractioncount": "1387",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1795194936964366377/retweets"
+            },
+            {
+              "userinteractioncount": "103",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1795194936964366377/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "665",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1795194936964366377"
+            },
+            {
+              "userinteractioncount": "1136805",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "8143",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1775238945506210004/likes"
+            },
+            {
+              "userinteractioncount": "1293",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1775238945506210004/retweets"
+            },
+            {
+              "userinteractioncount": "167",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1775238945506210004/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "2212",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1775238945506210004"
+            },
+            {
+              "userinteractioncount": "3614229",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "7792",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1753371890721165532/likes"
+            },
+            {
+              "userinteractioncount": "815",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1753371890721165532/retweets"
+            },
+            {
+              "userinteractioncount": "45",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1753371890721165532/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "300",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1753371890721165532"
+            },
+            {
+              "userinteractioncount": "876672",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "8328",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1756102649689104792/likes"
+            },
+            {
+              "userinteractioncount": "1316",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1756102649689104792/retweets"
+            },
+            {
+              "userinteractioncount": "96",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1756102649689104792/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "608",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1756102649689104792"
+            },
+            {
+              "userinteractioncount": "2839121",
+              "interactiontype": "https://schema.org/ViewAction"
+            },
+            {
+              "userinteractioncount": "5881",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1669412400850771969/likes"
+            },
+            {
+              "userinteractioncount": "1119",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1669412400850771969/retweets"
+            },
+            {
+              "userinteractioncount": "119",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1669412400850771969/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "413",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1669412400850771969"
+            },
+            {
+              "userinteractioncount": "1058824",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
+              "theme-color": "#FFFFFF",
+              "og:image:width": "4096",
+              "og:site_name": "X (formerly Twitter)",
+              "apple-mobile-web-app-title": "Twitter",
+              "al:android:package": "com.twitter.android",
+              "og:image:type": "jpg",
+              "al:ios:url": "twitter://user?screen_name=Tesla",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "First @robotaxi experiences in thread below",
+              "al:ios:app_store_id": "333903271",
+              "twitter:article": "true",
+              "og:type": "profile",
+              "al:ios:app_name": "X",
+              "og:title": "Tesla (@Tesla) on X",
+              "og:image:height": "1638",
+              "twitter:maxage": "86400",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://user?screen_name=Tesla",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla",
+              "al:android:app_name": "X"
+            }
+          ],
+          "videoobject": [
+            {
+              "duration": "PT0H0M38S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1933332656466636911",
+              "contenturl": "https://video.twimg.com/amplify_video/1933328966104068096/vid/avc1/3840x2160/5FJMaz5cBh-VYgRV.mp4?tag=21",
+              "uploaddate": "2025-06-13T01:16:39.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1933328966104068096/img/011Lt_Dg2pdPlEAk.jpg"
+            },
+            {
+              "duration": "PT0H0M14S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1913287517329109170",
+              "contenturl": "https://video.twimg.com/amplify_video/1913286205317304320/vid/avc1/1920x1080/VbH3h2D_Ti9Rz2Bx.mp4?tag=16",
+              "uploaddate": "2025-04-18T17:44:25.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1913286205317304320/img/jaGctMmlzwlfIQpt.jpg"
+            },
+            {
+              "duration": "PT0H1M0S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1898396889361391706",
+              "contenturl": "https://video.twimg.com/amplify_video/1898396798214897664/vid/avc1/1920x1080/93jHNpGh9pzld7WI.mp4?tag=16",
+              "uploaddate": "2025-03-08T15:34:23.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1898396798214897664/img/jF0fhkjYS6B0g-03.jpg"
+            },
+            {
+              "duration": "PT0H4M40S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1888344721250189646",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1888341539128291328/pu/vid/avc1/1920x1080/ReYN9Hm-JHnk9WqM.mp4?tag=14",
+              "uploaddate": "2025-02-08T21:50:39.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1888341539128291328/pu/img/UmD1XB1gCcHmFpzR.jpg"
+            },
+            {
+              "duration": "PT0H2M39S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1757817032559452498",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1757816641922940928/pu/vid/avc1/1920x1080/gjOivoAZ_RZwydlb.mp4?tag=14",
+              "uploaddate": "2024-02-14T17:20:13.000Z",
+              "name": "@Tesla's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1757816641922940928/pu/img/QglMZZKfs7CFmYx8.jpg"
+            },
+            {
+              "duration": "PT0H3M51S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1817609633462460899",
+              "contenturl": "https://video.twimg.com/ext_tw_video/1817607795862360064/pu/vid/avc1/1920x1080/f-GIyMlrbDIR5zHJ.mp4?tag=14",
+              "uploaddate": "2024-07-28T17:14:40.000Z",
+              "name": "@AIDRIVR's video Tweet",
+              "description": "Embedded video",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/ext_tw_video_thumb/1817607795862360064/pu/img/j7glnmHr9MhqnLNW.jpg"
+            },
+            {
+              "duration": "PT0H7M26S",
+              "embedurl": "https://platform.twitter.com/embed/Tweet.html?dnt=false&embedId=twitter-widget-1&frame=false&hideCard=false&hideThread=false&lang=en&id=1809446258433749309",
+              "contenturl": "https://video.twimg.com/amplify_video/1809440884322365442/vid/avc1/1920x1080/snq7nru393SV7xKV.mp4?tag=16",
+              "uploaddate": "2024-07-06T04:36:20.000Z",
+              "name": "Tesla FSD 12.4.3: Golden Gate Park to Fort Point",
+              "description": "Tesla FSD 12.4.3 drives from Golden Gate Park to Fort Point completely hands free with zero interventions",
+              "caption": "Embedded video",
+              "thumbnailurl": "https://pbs.twimg.com/amplify_video_thumb/1809440884322365442/img/5MwsXASy38Khfs-r.jpg"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Profile posts"
+            }
+          ],
+          "creativework": [
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/i4PcEklOWj"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/3B6m2uiBbE"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/MnZuHzCeDl"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/2jvMQOXGkM"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/uFCg69a6tN"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/Fk40KzvP8m"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/eItJNuyqVX"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/FLyk30QBLk"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/YJEjZIYoTA"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/cc324ajyE2"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/243adViPj1"
+            },
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/YKyTxedeKM"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1936877624036307315",
+              "commentcount": "1278",
+              "articlebody": "First @robotaxi experiences in thread below",
+              "position": "1",
+              "datecreated": "2025-06-22T20:03:05.000Z",
+              "datepublished": "2025-06-22T20:03:05.000Z",
+              "url": "https://twitter.com/Tesla/status/1936877624036307315"
+            },
+            {
+              "identifier": "1933332656466636911",
+              "commentcount": "2727",
+              "articlebody": "Model S & X are now even better – launching today in the US 🇺🇸 Highlights: – Frost Blue paint color – Up to 410 miles of range (Model S Long Range – our longest range Tesla yet)...",
+              "position": "2",
+              "datecreated": "2025-06-13T01:16:39.000Z",
+              "datepublished": "2025-06-13T01:16:39.000Z",
+              "url": "https://twitter.com/Tesla/status/1933332656466636911"
+            },
+            {
+              "identifier": "1913287517329109170",
+              "commentcount": "2401",
+              "articlebody": "The only robot car you can actually buy And it will keep getting better with free over-the-air software updates",
+              "position": "3",
+              "datecreated": "2025-04-18T17:44:25.000Z",
+              "datepublished": "2025-04-18T17:44:25.000Z",
+              "url": "https://twitter.com/Tesla/status/1913287517329109170"
+            },
+            {
+              "identifier": "1898396889361391706",
+              "commentcount": "3849",
+              "articlebody": "New Model Y in 60 seconds",
+              "position": "4",
+              "datecreated": "2025-03-08T15:34:23.000Z",
+              "datepublished": "2025-03-08T15:34:23.000Z",
+              "url": "https://twitter.com/Tesla/status/1898396889361391706"
+            },
+            {
+              "identifier": "1888344721250189646",
+              "commentcount": "2026",
+              "articlebody": "Design & engineering walkthrough of New Model Y",
+              "position": "5",
+              "datecreated": "2025-02-08T21:50:39.000Z",
+              "datepublished": "2025-02-08T21:50:39.000Z",
+              "url": "https://twitter.com/Tesla/status/1888344721250189646"
+            },
+            {
+              "identifier": "1884605742826557729",
+              "commentcount": "575",
+              "articlebody": "Q4 & FY 2024 Earnings Call at 4:30pm CT today",
+              "position": "6",
+              "datecreated": "2025-01-29T14:13:18.000Z",
+              "datepublished": "2025-01-29T14:13:18.000Z",
+              "url": "https://twitter.com/Tesla/status/1884605742826557729"
+            },
+            {
+              "identifier": "1882595585993376179",
+              "commentcount": "2493",
+              "articlebody": "Meet the new Model Y Maximum efficiency. Smoother rides. All-new interior. New on the outside: – Redesigned exterior with improved aerodynamics to unlock better range, performance & longevity...",
+              "position": "7",
+              "datecreated": "2025-01-24T01:05:39.000Z",
+              "datepublished": "2025-01-24T01:05:39.000Z",
+              "url": "https://twitter.com/Tesla/status/1882595585993376179"
+            },
+            {
+              "identifier": "1757817032559452498",
+              "commentcount": "5249",
+              "articlebody": "Making Model 3 even better",
+              "position": "8",
+              "datecreated": "2024-02-14T17:20:13.000Z",
+              "datepublished": "2024-02-14T17:20:13.000Z",
+              "url": "https://twitter.com/Tesla/status/1757817032559452498"
+            },
+            {
+              "identifier": "1849421034220339289",
+              "commentcount": "814",
+              "articlebody": "Thanks for the kind words! Our goal is to bring you the biggest bang for your buck with every vehicle - range, safety, convenience Starts at $29,990 (incl federal tax credit + est gas savings)",
+              "position": "9",
+              "datecreated": "2024-10-24T12:01:49.000Z",
+              "isbasedon": "https://twitter.com/Out_of_Spec/status/1849118666702348757",
+              "datepublished": "2024-10-24T12:01:49.000Z",
+              "url": "https://twitter.com/Tesla/status/1849421034220339289"
+            },
+            {
+              "identifier": "1849175810919325962",
+              "commentcount": "353",
+              "articlebody": "Q3 2024 Earnings Call live at 4:30pm CT",
+              "position": "10",
+              "datecreated": "2024-10-23T19:47:24.000Z",
+              "datepublished": "2024-10-23T19:47:24.000Z",
+              "url": "https://twitter.com/Tesla/status/1849175810919325962"
+            },
+            {
+              "identifier": "1844572058769924143",
+              "commentcount": "678",
+              "articlebody": "The future is autonomous Event starts now",
+              "position": "11",
+              "datecreated": "2024-10-11T02:53:43.000Z",
+              "isbasedon": "https://twitter.com/Tesla/status/1843922599765590148",
+              "datepublished": "2024-10-11T02:53:43.000Z",
+              "url": "https://twitter.com/Tesla/status/1844572058769924143"
+            },
+            {
+              "identifier": "1843922599765590148",
+              "commentcount": "7016",
+              "articlebody": "The future will be streamed live 10/10, 7pm PT https://x.com/i/broadcasts/1YqJDkbjazvGV…",
+              "position": "12",
+              "datecreated": "2024-10-09T07:53:00.000Z",
+              "datepublished": "2024-10-09T07:53:00.000Z",
+              "url": "https://twitter.com/Tesla/status/1843922599765590148"
+            },
+            {
+              "identifier": "1821193568545067131",
+              "commentcount": "2117",
+              "articlebody": "Tesla vehicles cost the least to maintain per Consumer Reports",
+              "position": "13",
+              "datecreated": "2024-08-07T14:35:57.000Z",
+              "datepublished": "2024-08-07T14:35:57.000Z",
+              "url": "https://twitter.com/Tesla/status/1821193568545067131"
+            },
+            {
+              "identifier": "1817997751541551194",
+              "commentcount": "545",
+              "articlebody": "FSD Supervised 12.5 can find its way out of parking lots as well as unmarked roads",
+              "position": "14",
+              "datecreated": "2024-07-29T18:56:55.000Z",
+              "isbasedon": "https://twitter.com/AIDRIVR/status/1817609633462460899",
+              "datepublished": "2024-07-29T18:56:55.000Z",
+              "url": "https://twitter.com/Tesla/status/1817997751541551194"
+            },
+            {
+              "identifier": "1809928986807443861",
+              "commentcount": "1892",
+              "articlebody": "FSD Supervised can navigate complex city traffic",
+              "position": "15",
+              "datecreated": "2024-07-07T12:34:31.000Z",
+              "isbasedon": "https://twitter.com/WholeMarsBlog/status/1809446258433749309",
+              "datepublished": "2024-07-07T12:34:31.000Z",
+              "url": "https://twitter.com/Tesla/status/1809928986807443861"
+            },
+            {
+              "identifier": "1795194936964366377",
+              "commentcount": "665",
+              "articlebody": "Navigating a construction zone & taking into account signs from workers indicating when to proceed Making a turn in a busy area with a large number of pedestrians crossing the street Driving...",
+              "publisher": "X (formerly Twitter)",
+              "position": "16",
+              "datecreated": "2024-05-27T20:46:40.000Z",
+              "headline": "Recent FSD Supervised highlights from our owners",
+              "datepublished": "2024-05-27T20:46:40.000Z",
+              "url": "https://twitter.com/Tesla/status/1795194936964366377"
+            },
+            {
+              "identifier": "1775238945506210004",
+              "commentcount": "2212",
+              "articlebody": "Reply with your best FSD video that you’d show to someone who hasn’t experienced V12 yet 👀",
+              "position": "17",
+              "datecreated": "2024-04-02T19:08:41.000Z",
+              "datepublished": "2024-04-02T19:08:41.000Z",
+              "url": "https://twitter.com/Tesla/status/1775238945506210004"
+            },
+            {
+              "identifier": "1753371890721165532",
+              "commentcount": "300",
+              "articlebody": "In-depth review of the upgraded Model 3",
+              "position": "18",
+              "datecreated": "2024-02-02T10:56:49.000Z",
+              "isbasedon": "https://twitter.com/MKBHD/status/1753228338456363279",
+              "datepublished": "2024-02-02T10:56:49.000Z",
+              "url": "https://twitter.com/Tesla/status/1753371890721165532"
+            },
+            {
+              "identifier": "1756102649689104792",
+              "commentcount": "608",
+              "articlebody": "Access a range of free resources from DIY guides to full service manuals, wiring diagrams, diagnostic cables & remote data connections for S3XY & Roadster →",
+              "position": "19",
+              "datecreated": "2024-02-09T23:47:53.000Z",
+              "datepublished": "2024-02-09T23:47:53.000Z",
+              "url": "https://twitter.com/Tesla/status/1756102649689104792"
+            },
+            {
+              "identifier": "1669412400850771969",
+              "commentcount": "413",
+              "articlebody": "Total cost of ownership for a Tesla is lower than that of comparable gas vehicles",
+              "position": "20",
+              "datecreated": "2023-06-15T18:31:47.000Z",
+              "datepublished": "2023-06-15T18:31:47.000Z",
+              "url": "https://twitter.com/Tesla/status/1669412400850771969"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"Engineered for safety, for everyone\" / X",
+        "htmlTitle": "Tesla on X: &quot;Engineered for safety, for everyone&quot; / X",
+        "link": "https://x.com/Tesla/status/1921995704584831142",
+        "displayLink": "x.com",
+        "snippet": "May 12, 2025 ... The system intelligently detects passengers characteristics, enabling optimal restraint and airbag deployment based on occupant size, position and environmental ...",
+        "htmlSnippet": "May 12, 2025 \u003cb\u003e...\u003c/b\u003e The system intelligently detects passengers characteristics, enabling optimal restraint and airbag deployment based on occupant size, position and environmental&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1921995704584831142",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1921995704584831142",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvlElPk8ZNSqEG7-L1ex4QVLADPYJTAV_O15IAvzZ0X_8Iqa0fGiJPrFA1&s",
+              "width": "355",
+              "height": "142"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gqv92DZXgAAdwJ4.jpg",
+              "width": "1200",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gqv92DZXgAAdwJ4?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24110808",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "72",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9652",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "2892",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1921995704584831142/likes"
+            },
+            {
+              "userinteractioncount": "817",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1921995704584831142/retweets"
+            },
+            {
+              "userinteractioncount": "93",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1921995704584831142/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "183",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1921995704584831142"
+            },
+            {
+              "userinteractioncount": "2156272",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/media/Gqv92DZXgAAdwJ4.jpg:large",
+              "theme-color": "#FFFFFF",
+              "og:image:width": "1200",
+              "og:site_name": "X (formerly Twitter)",
+              "apple-mobile-web-app-title": "Twitter",
+              "al:android:package": "com.twitter.android",
+              "og:image:type": "jpg",
+              "al:ios:url": "twitter://status?id=1921995704584831142",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Engineered for safety, for everyone",
+              "al:ios:app_store_id": "333903271",
+              "twitter:article": "true",
+              "og:type": "article",
+              "al:ios:app_name": "X",
+              "og:title": "Tesla (@Tesla) on X",
+              "og:image:height": "480",
+              "twitter:maxage": "86400",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1921995704584831142",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1921995704584831142",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/media/Gqv92DZXgAAdwJ4.jpg:large"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1921995704584831142",
+              "commentcount": "183",
+              "articlebody": "Tesla vehicles are engineered to be among the safest cars in the world – helping to protect every passenger, in every seat. Traditional crash tests have historically been based on the average...",
+              "publisher": "X (formerly Twitter)",
+              "position": "1",
+              "datecreated": "2025-05-12T18:27:39.000Z",
+              "headline": "Engineered for safety, for everyone",
+              "datepublished": "2025-05-12T18:27:39.000Z",
+              "url": "https://twitter.com/Tesla/status/1921995704584831142",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1921995704584831142"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"Q2 2025 was a seminal point in Tesla's history: the ...",
+        "htmlTitle": "Tesla on X: &quot;Q2 2025 was a seminal point in Tesla&#39;s history: the ...",
+        "link": "https://x.com/Tesla/status/1948114699238649981",
+        "displayLink": "x.com",
+        "snippet": "Jul 23, 2025 ... Q2 2025 was a seminal point in Tesla's history: the beginning of our transition from leading the electric vehicle and renewable energy industries to also ...",
+        "htmlSnippet": "Jul 23, 2025 \u003cb\u003e...\u003c/b\u003e Q2 2025 was a seminal point in Tesla&#39;s history: the beginning of our transition from leading the electric vehicle and renewable energy industries to also&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1948114699238649981",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1948114699238649981",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSlvpbz0pzO3J80KpIUSdYV8A-8tI2cocBsJtB6M9ul9mBb5FvjYA54k8&s",
+              "width": "300",
+              "height": "168"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwkXyIVWIAA2Gg_.jpg",
+              "width": "3428",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwkXyIVWIAA2Gg_?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwkX4GTXQAAtxeY.jpg",
+              "width": "3840",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwkX4GTXQAAtxeY?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwkX4GaW4AAUeVC.jpg",
+              "width": "4096",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwkX4GaW4AAUeVC?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GwkX8jHWYAAx3fr.jpg",
+              "width": "4096",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GwkX8jHWYAAx3fr?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24115500",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "72",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9653",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "12952",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1948114699238649981/likes"
+            },
+            {
+              "userinteractioncount": "3332",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1948114699238649981/retweets"
+            },
+            {
+              "userinteractioncount": "191",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1948114699238649981/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "996",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1948114699238649981"
+            },
+            {
+              "userinteractioncount": "1858997",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/media/GwkXyIVWIAA2Gg_.jpg:large",
+              "theme-color": "#FFFFFF",
+              "og:type": "article",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://status?id=1948114699238649981",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Q2 2025 was a seminal point in Tesla’s history: the beginning of our transition from leading the electric vehicle and renewable energy industries to also becoming a leader in AI, robotics &amp; related services (hi @robotaxi)\n\nWe officially launched our Robotaxi service in Austin in",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1948114699238649981",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1948114699238649981",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "creativework": [
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/QkGO6ojybf"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/media/GwkXyIVWIAA2Gg_.jpg:large"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1948114699238649981",
+              "commentcount": "996",
+              "articlebody": "Q2 2025 was a seminal point in Tesla’s history: the beginning of our transition from leading the electric vehicle and renewable energy industries to also becoming a leader in AI, robotics...",
+              "position": "1",
+              "datecreated": "2025-07-23T20:15:13.000Z",
+              "datepublished": "2025-07-23T20:15:13.000Z",
+              "url": "https://twitter.com/Tesla/status/1948114699238649981",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1948114699238649981"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"A few 2024 stats – Our customers avoided releasing ...",
+        "htmlTitle": "Tesla on X: &quot;A few 2024 stats – Our customers avoided releasing ...",
+        "link": "https://x.com/Tesla/status/1914736466363556171",
+        "displayLink": "x.com",
+        "snippet": "Apr 22, 2025 ... A few 2024 stats – Our customers avoided releasing over 30 million metric tons of CO2e into the Earth's atmosphere – Our Supercharger network was fully powered ...",
+        "htmlSnippet": "Apr 22, 2025 \u003cb\u003e...\u003c/b\u003e A few 2024 stats – Our customers avoided releasing over 30 million metric tons of CO2e into the Earth&#39;s atmosphere – Our Supercharger network was fully powered&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1914736466363556171",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1914736466363556171",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxiMN3oWW1i7QwtSYw2mWiNjJn1FoFFJsYX3hNkMw3KboQy50o3pSzMXQJ&s",
+              "width": "200",
+              "height": "200"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/GpKCLCNXcAAAews.jpg",
+              "width": "1280",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GpKCLCNXcAAAews?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GpKCLCVXoAESBgm.jpg",
+              "width": "1280",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GpKCLCVXoAESBgm?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GpKCLCPXcAAf8yy.jpg",
+              "width": "4096",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GpKCLCPXcAAf8yy?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24040770",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "70",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9584",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "10078",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1914736466363556171/likes"
+            },
+            {
+              "userinteractioncount": "2074",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1914736466363556171/retweets"
+            },
+            {
+              "userinteractioncount": "129",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1914736466363556171/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "601",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1914736466363556171"
+            },
+            {
+              "userinteractioncount": "2394468",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
+              "theme-color": "#FFFFFF",
+              "og:type": "article",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://status?id=1914736466363556171",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "A few 2024 stats\n\n– Our customers avoided releasing over 30 million metric tons of CO2e into the Earth’s atmosphere\n\n– Our Supercharger network was fully powered by renewable energy for the 4th year in a row (achieved through combination of onsite resources &amp; annual renewable",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1914736466363556171",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1914736466363556171",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1914736466363556171",
+              "commentcount": "601",
+              "articlebody": "A few 2024 stats – Our customers avoided releasing over 30 million metric tons of CO2e into the Earth’s atmosphere – Our Supercharger network was fully powered by renewable energy for...",
+              "position": "1",
+              "datecreated": "2025-04-22T17:42:02.000Z",
+              "isbasedon": "https://twitter.com/Tesla/status/1914736043246444943",
+              "datepublished": "2025-04-22T17:42:02.000Z",
+              "url": "https://twitter.com/Tesla/status/1914736466363556171",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1914736466363556171"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"Q3 2024 Shareholder Update → https://t.co ...",
+        "htmlTitle": "Tesla on X: &quot;Q3 2024 Shareholder Update → https://t.co ...",
+        "link": "https://x.com/Tesla/status/1849180540408041859",
+        "displayLink": "x.com",
+        "snippet": "Oct 23, 2024 ... Produced our 7 millionth vehicle at Fremont factory! Preparations for new vehicles remain underway (including more affordable models), which we'll begin ...",
+        "htmlSnippet": "Oct 23, 2024 \u003cb\u003e...\u003c/b\u003e Produced our 7 millionth vehicle at Fremont factory! Preparations for new vehicles remain underway (including more affordable models), which we&#39;ll begin&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1849180540408041859",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1849180540408041859",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQiHjE6RRybtMT1pNVijYOMbBNJ7ylhuEWP6sB2Kd8b5ynuEwyzExfxyk&s",
+              "width": "318",
+              "height": "159"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gamaes3XsAAHnj3.jpg",
+              "width": "2180",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gamaes3XsAAHnj3?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GamaeuOXsAA0XpH.jpg",
+              "width": "2180",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GamaeuOXsAA0XpH?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gamaet4XAAAAFKO.jpg",
+              "width": "2182",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gamaet4XAAAAFKO?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gamaet4WcAAil-q.jpg",
+              "width": "2182",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gamaet4WcAAil-q?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24021938",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "70",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9537",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "11413",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1849180540408041859/likes"
+            },
+            {
+              "userinteractioncount": "2258",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1849180540408041859/retweets"
+            },
+            {
+              "userinteractioncount": "445",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1849180540408041859/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "532",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1849180540408041859"
+            },
+            {
+              "userinteractioncount": "1143024",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/media/Gamaes3XsAAHnj3.jpg:large",
+              "theme-color": "#FFFFFF",
+              "og:type": "article",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://status?id=1849180540408041859",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Q3 2024 Shareholder Update → https://t.co/sXBSeLibSL\n\n— Highlights\n\n- Produced our 7 millionth vehicle at Fremont factory!\n\n- Preparations for new vehicles remain underway (including more affordable models), which we'll begin launching in the first half of 2025\n\n- Record gross",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1849180540408041859",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1849180540408041859",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "creativework": [
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/sXBSeLibSL"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/media/Gamaes3XsAAHnj3.jpg:large"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1849180540408041859",
+              "commentcount": "532",
+              "articlebody": "Q3 2024 Shareholder Update → https://ir.tesla.com — Highlights - Produced our 7 millionth vehicle at Fremont factory! - Preparations for new vehicles remain underway (including more affordable...",
+              "position": "1",
+              "datecreated": "2024-10-23T20:06:11.000Z",
+              "datepublished": "2024-10-23T20:06:11.000Z",
+              "url": "https://twitter.com/Tesla/status/1849180540408041859",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1849180540408041859"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"Summary of efforts Tesla has done to support ...",
+        "htmlTitle": "Tesla on X: &quot;Summary of efforts Tesla has done to support ...",
+        "link": "https://x.com/Tesla/status/1878587556536717376",
+        "displayLink": "x.com",
+        "snippet": "Jan 12, 2025 ... Summary of efforts Tesla has done to support employees & communities impacted by the LA fires Impacted employees (home lost or destroyed by fires) We're ...",
+        "htmlSnippet": "Jan 12, 2025 \u003cb\u003e...\u003c/b\u003e Summary of efforts Tesla has done to support employees &amp; communities impacted by the LA fires Impacted employees (home lost or destroyed by fires) We&#39;re&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1878587556536717376",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1878587556536717376",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8MRKjJSXXql48QH3hzTSMjKT0HqSY0WLKIWwzdEa6NWP9cbWJ-U8fOJc&s",
+              "width": "253",
+              "height": "199"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/GhIUc6uWUAAJ0LL.jpg",
+              "width": "1200",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GhIUc6uWUAAJ0LL?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GhIUfU_WgAAfUHE.jpg",
+              "width": "1526",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GhIUfU_WgAAfUHE?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GhIUhvZXcAElR81.jpg",
+              "width": "2066",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GhIUhvZXcAElR81?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GhIUltGXEAAFKpB.jpg",
+              "width": "800",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GhIUltGXEAAFKpB?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24063260",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "70",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9621",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "21663",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1878587556536717376/likes"
+            },
+            {
+              "userinteractioncount": "3918",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1878587556536717376/retweets"
+            },
+            {
+              "userinteractioncount": "543",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1878587556536717376/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1369",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1878587556536717376"
+            },
+            {
+              "userinteractioncount": "21998749",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/media/GhIUc6uWUAAJ0LL.jpg:large",
+              "theme-color": "#FFFFFF",
+              "og:type": "article",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://status?id=1878587556536717376",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Summary of efforts Tesla has done to support employees &amp; communities impacted by the LA fires\n\nImpacted employees (home lost or destroyed by fires) We're covering housing accommodations &amp; supporting employees with transportation &amp; meals.\n\nSuperchargers\nAll our Supercharger sites",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1878587556536717376",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1878587556536717376",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "creativework": [
+            {
+              "name": "Expanded Tweet URLs",
+              "url": "https://t.co/GhXwNPEwPl"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/media/GhIUc6uWUAAJ0LL.jpg:large"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1878587556536717376",
+              "commentcount": "1369",
+              "articlebody": "Summary of efforts Tesla has done to support employees & communities impacted by the LA fires Impacted employees (home lost or destroyed by fires) We're covering housing accommodations & supporting...",
+              "position": "1",
+              "datecreated": "2025-01-12T23:39:10.000Z",
+              "datepublished": "2025-01-12T23:39:10.000Z",
+              "url": "https://twitter.com/Tesla/status/1878587556536717376",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1878587556536717376"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"FSD Supervised is $99/month, which is effectively $3.33 ...",
+        "htmlTitle": "Tesla on X: &quot;FSD Supervised is $99/month, which is effectively $3.33 ...",
+        "link": "https://x.com/Tesla/status/1915527292417446342",
+        "displayLink": "x.com",
+        "snippet": "Apr 24, 2025 ... My 91yo mom bought a Model 3 with FSD in Jan 2025. It was either that or stop driving. She uses FSD every time she drives. She frequently summons her car to ...",
+        "htmlSnippet": "Apr 24, 2025 \u003cb\u003e...\u003c/b\u003e My 91yo mom bought a Model 3 with FSD in Jan 2025. It was either that or stop driving. She uses FSD every time she drives. She frequently summons her car to&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1915527292417446342",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1915527292417446342",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxiMN3oWW1i7QwtSYw2mWiNjJn1FoFFJsYX3hNkMw3KboQy50o3pSzMXQJ&s",
+              "width": "200",
+              "height": "200"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/Go3XpfUbwAA_-gJ.jpg",
+              "width": "4032",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Go3XpfUbwAA_-gJ?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24065662",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "70",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9625",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "10693",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1915527292417446342/likes"
+            },
+            {
+              "userinteractioncount": "1658",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1915527292417446342/retweets"
+            },
+            {
+              "userinteractioncount": "315",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1915527292417446342/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1289",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1915527292417446342"
+            },
+            {
+              "userinteractioncount": "38109765",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
+              "theme-color": "#FFFFFF",
+              "og:type": "article",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://status?id=1915527292417446342",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "FSD Supervised is $99/month, which is effectively $3.33/day\n\nYour personal chauffeur for less than the cost of a coffee",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1915527292417446342",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1915527292417446342",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1915527292417446342",
+              "commentcount": "1289",
+              "articlebody": "FSD Supervised is $99/month, which is effectively $3.33/day Your personal chauffeur for less than the cost of a coffee",
+              "position": "1",
+              "datecreated": "2025-04-24T22:04:29.000Z",
+              "isbasedon": "https://twitter.com/teka9278/status/1913422680839303422",
+              "datepublished": "2025-04-24T22:04:29.000Z",
+              "url": "https://twitter.com/Tesla/status/1915527292417446342",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1915527292417446342"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"Road trips in a Tesla are extremely easy\" / X",
+        "htmlTitle": "Tesla on X: &quot;Road trips in a Tesla are extremely easy&quot; / X",
+        "link": "https://x.com/Tesla/status/1931054843478884573",
+        "displayLink": "x.com",
+        "snippet": "Jun 6, 2025 ... Probably the most frequent question we get about our Teslas is about long distance travel. How far can you go in that thing!? @TeslaCharging positions most ...",
+        "htmlSnippet": "Jun 6, 2025 \u003cb\u003e...\u003c/b\u003e Probably the most frequent question we get about our Teslas is about long distance travel. How far can you go in that thing!? @TeslaCharging positions most&nbsp;...",
+        "formattedUrl": "https://x.com/Tesla/status/1931054843478884573",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1931054843478884573",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxiMN3oWW1i7QwtSYw2mWiNjJn1FoFFJsYX3hNkMw3KboQy50o3pSzMXQJ&s",
+              "width": "200",
+              "height": "200"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gsx7rm2WUAAwsFz.jpg",
+              "width": "1536",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gsx7rm2WUAAwsFz?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gsx7rm-XcAEtgnK.jpg",
+              "width": "2048",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gsx7rm-XcAEtgnK?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gsx7rm-WUAAh-lX.jpg",
+              "width": "1815",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gsx7rm-WUAAh-lX?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gsx7rm3XoAAEXYC.jpg",
+              "width": "1893",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gsx7rm3XoAAEXYC?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24113744",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "72",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9653",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "4045",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1931054843478884573/likes"
+            },
+            {
+              "userinteractioncount": "750",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1931054843478884573/retweets"
+            },
+            {
+              "userinteractioncount": "56",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1931054843478884573/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "304",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1931054843478884573"
+            },
+            {
+              "userinteractioncount": "696429",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
+              "theme-color": "#FFFFFF",
+              "og:type": "article",
+              "og:site_name": "X (formerly Twitter)",
+              "al:ios:app_name": "X",
+              "apple-mobile-web-app-title": "Twitter",
+              "og:title": "Tesla (@Tesla) on X",
+              "al:android:package": "com.twitter.android",
+              "al:ios:url": "twitter://status?id=1931054843478884573",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Road trips in a Tesla are extremely easy",
+              "al:ios:app_store_id": "333903271",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1931054843478884573",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1931054843478884573",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1931054843478884573",
+              "commentcount": "304",
+              "articlebody": "Road trips in a Tesla are extremely easy",
+              "position": "1",
+              "datecreated": "2025-06-06T18:25:26.000Z",
+              "isbasedon": "https://twitter.com/ChrisandJulie/status/1931054359401439660",
+              "datepublished": "2025-06-06T18:25:26.000Z",
+              "url": "https://twitter.com/Tesla/status/1931054843478884573",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1931054843478884573"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "customsearch#result",
+        "title": "Tesla on X: \"Here's what's coming in the 2024 Tesla Holiday Update ...",
+        "htmlTitle": "Tesla on X: &quot;Here&#39;s what&#39;s coming in the 2024 Tesla Holiday Update ...",
+        "link": "https://x.com/Tesla/status/1863433027155804639",
+        "displayLink": "x.com",
+        "snippet": "Dec 2, 2024 ... Here's what's coming in the 2024 Tesla Holiday Update! 1K 3K 13K 5M Coming to you as an over-the-air update beginning next week!",
+        "htmlSnippet": "Dec 2, 2024 \u003cb\u003e...\u003c/b\u003e Here&#39;s what&#39;s coming in the 2024 Tesla Holiday Update! 1K 3K 13K 5M Coming to you as an over-the-air update beginning next week!",
+        "formattedUrl": "https://x.com/Tesla/status/1863433027155804639",
+        "htmlFormattedUrl": "https://x.com/Tesla/status/1863433027155804639",
+        "pagemap": {
+          "cse_thumbnail": [
+            {
+              "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE_GsTgNkEG0DxNwtSsCviSv-r9gzDl0SgWp_5kU0_MkgEGIgzvalZoPit&s",
+              "width": "355",
+              "height": "142"
+            }
+          ],
+          "imageobject": [
+            {
+              "contenturl": "https://pbs.twimg.com/media/GdvT_X5akAE9fZ6.jpg",
+              "width": "1200",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GdvT_X5akAE9fZ6?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdvm6B6bYAAfcgR.jpg",
+              "width": "3000",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdvm6B6bYAAfcgR?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv2S2kaMAATHtF.jpg",
+              "width": "3840",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv2S2kaMAATHtF?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv4NkoaQAAKO-z.jpg",
+              "width": "591",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv4NkoaQAAKO-z?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv6u1DbAAAV81e.jpg",
+              "width": "1080",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv6u1DbAAAV81e?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv4YJ-bUAA3AzA.png",
+              "width": "454",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv4YJ-bUAA3AzA?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv4fSEbkAE1QI9.jpg",
+              "width": "1920",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv4fSEbkAE1QI9?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv4mtXa0AAKPla.jpg",
+              "width": "1920",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv4mtXa0AAKPla?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv4s7CboAA0oAy.jpg",
+              "width": "1920",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv4s7CboAA0oAy?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv5AKLaAAAhtHV.jpg",
+              "width": "2560",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv5AKLaAAAhtHV?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv5AJqaMAA_4Qm.jpg",
+              "width": "2560",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv5AJqaMAA_4Qm?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv5MUHbgAAzQwL.jpg",
+              "width": "2560",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv5MUHbgAAzQwL?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/GdwX3tgbQAAB4C8.jpg",
+              "width": "1182",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/GdwX3tgbQAAB4C8?format=jpg&name=thumb"
+            },
+            {
+              "contenturl": "https://pbs.twimg.com/media/Gdv5c3naMAAW1k8.jpg",
+              "width": "1429",
+              "caption": "Image",
+              "thumbnailurl": "https://pbs.twimg.com/media/Gdv5c3naMAAW1k8?format=jpg&name=thumb"
+            }
+          ],
+          "person": [
+            {
+              "identifier": "13298072",
+              "givenname": "Tesla",
+              "additionalname": "Tesla"
+            }
+          ],
+          "interactioncounter": [
+            {
+              "userinteractioncount": "24122659",
+              "interactiontype": "https://schema.org/FollowAction",
+              "name": "Likes"
+            },
+            {
+              "userinteractioncount": "72",
+              "interactiontype": "https://schema.org/SubscribeAction",
+              "name": "Retweets"
+            },
+            {
+              "userinteractioncount": "9657",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Quotes"
+            },
+            {
+              "userinteractioncount": "13868",
+              "interactiontype": "https://schema.org/LikeAction",
+              "name": "Likes",
+              "url": "https://twitter.com/Tesla/status/1863433027155804639/likes"
+            },
+            {
+              "userinteractioncount": "2255",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Retweets",
+              "url": "https://twitter.com/Tesla/status/1863433027155804639/retweets"
+            },
+            {
+              "userinteractioncount": "1113",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Quotes",
+              "url": "https://twitter.com/Tesla/status/1863433027155804639/retweets/with_comments"
+            },
+            {
+              "userinteractioncount": "1213",
+              "interactiontype": "https://schema.org/InteractAction",
+              "name": "Replies",
+              "url": "https://twitter.com/Tesla/status/1863433027155804639"
+            },
+            {
+              "userinteractioncount": "5781862",
+              "interactiontype": "https://schema.org/ViewAction"
+            }
+          ],
+          "metatags": [
+            {
+              "apple-itunes-app": "app-id=333903271",
+              "og:image": "https://pbs.twimg.com/media/GdvT_X5akAE9fZ6.jpg:large",
+              "theme-color": "#FFFFFF",
+              "og:image:width": "1200",
+              "og:site_name": "X (formerly Twitter)",
+              "apple-mobile-web-app-title": "Twitter",
+              "al:android:package": "com.twitter.android",
+              "og:image:type": "jpg",
+              "al:ios:url": "twitter://status?id=1863433027155804639",
+              "title": "Tesla (@Tesla) on X",
+              "og:description": "Here's what's coming in the 2024 Tesla Holiday Update 🎁",
+              "al:ios:app_store_id": "333903271",
+              "twitter:article": "true",
+              "og:type": "article",
+              "al:ios:app_name": "X",
+              "og:title": "Tesla (@Tesla) on X",
+              "og:image:height": "480",
+              "twitter:maxage": "86400",
+              "facebook-domain-verification": "x6sdcc8b5ju3bh8nbm59eswogvg6t1",
+              "al:android:url": "twitter://status?id=1863433027155804639",
+              "fb:app_id": "2231777543",
+              "apple-mobile-web-app-status-bar-style": "white",
+              "viewport": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover",
+              "mobile-web-app-capable": "yes",
+              "og:url": "https://x.com/Tesla/status/1863433027155804639",
+              "al:android:app_name": "X"
+            }
+          ],
+          "collection": [
+            {
+              "name": "Post with replies"
+            }
+          ],
+          "cse_image": [
+            {
+              "src": "https://pbs.twimg.com/media/GdvT_X5akAE9fZ6.jpg:large"
+            }
+          ],
+          "socialmediaposting": [
+            {
+              "identifier": "1863433027155804639",
+              "commentcount": "1213",
+              "articlebody": "Coming to you as an over-the-air update beginning next week! Tesla App on Apple Watch Use your Apple Watch as your phone key You can also view battery charge, open frunk & turn on climate control...",
+              "datemodified": "2024-12-02T19:54:35.000Z",
+              "publisher": "X (formerly Twitter)",
+              "position": "1",
+              "datecreated": "2024-12-02T04:00:29.000Z",
+              "headline": "Here's what's coming in the 2024 Tesla Holiday Update 🎁",
+              "datepublished": "2024-12-02T04:00:29.000Z",
+              "url": "https://twitter.com/Tesla/status/1863433027155804639",
+              "mainentityofpage": "https://twitter.com/Tesla/status/1863433027155804639"
+            }
+          ]
+        }
+      }
+    ]
+  }
